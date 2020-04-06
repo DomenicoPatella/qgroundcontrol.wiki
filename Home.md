@@ -1,3 +1,5 @@
+![](https://github.com/DomenicoPatella/qgroundcontrol/blob/QGCustomAPM/wiki-content/media/Pic1.png)
+
 QGC offer the possibility to deploy a custom build . This allow to:
 
 * Define a single flight stack to avoid carrying over unnecessary code
