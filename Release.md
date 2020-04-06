@@ -1,2 +1,3 @@
 Android 32 bit 
-Release 4.0.14 
+
+[Apk 4.0.14](https://github.com/DomenicoPatella/qgroundcontrol/blob/QGCustomAPM/wiki-content/Release/Android-32/QGCustom_4_0_14.apk)
