@@ -1,0 +1,1 @@
+Android 32 bit
