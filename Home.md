@@ -15,3 +15,7 @@ Define your own resources for all of the above
 
 This is my personal release with only APM firmware support .
 The style of widget has changed to have transparency on video background.
+
+![](https://github.com/DomenicoPatella/qgroundcontrol/blob/QGCustomAPM/wiki-content/media/Header1.jpeg)
+
+![](https://github.com/DomenicoPatella/qgroundcontrol/blob/QGCustomAPM/wiki-content/media/Header2.jpeg)
