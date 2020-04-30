@@ -27,4 +27,6 @@ There is the possibility to select which type of battery function from Advanced
 APM Show the battery percent from flight controller
 LIPO battery percent remaining approximation is calculated with asymmetric sigmoidal function (green curve)
 
-![](https://github.com/DomenicoPatella/qgroundcontrol/blob/QGCustomAPM/wiki-content/media/lipoGraph.jpeg)
+
+![](https://github.com/DomenicoPatella/qgroundcontrol/blob/QGCustomAPM/wiki-content/media/LipoGraph.jpeg)
+
