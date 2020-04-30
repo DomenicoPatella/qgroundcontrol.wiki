@@ -22,3 +22,9 @@ The style of widget has changed to have transparency on video background.
 
 I added some features for battery monitoring. When we use a power module only voltage e current is present. From battery menu will be possible input the cell numbers to calculate the average cell voltage.
 A graph below the toolbar will show the the flight time estimated
+There is the possibility to select which type of battery function from Advanced
+
+APM Show the battery percent from flight controller
+LIPO battery percent remaining approximation is calculated with asymmetric sigmoidal function (green curve)
+
+![](https://github.com/DomenicoPatella/qgroundcontrol/blob/QGCustomAPM/wiki-content/media/lipo_Graph.jpeg)
