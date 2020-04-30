@@ -19,3 +19,6 @@ The style of widget has changed to have transparency on video background.
 ![](https://github.com/DomenicoPatella/qgroundcontrol/blob/QGCustomAPM/wiki-content/media/Header1.jpeg)
 
 ![](https://github.com/DomenicoPatella/qgroundcontrol/blob/QGCustomAPM/wiki-content/media/Header2.jpeg)
+
+I added some features for battery monitoring. When we use a power module only voltage e current is present. From battery menu will be possible input the cell numbers to calculate the average cell voltage.
+A graph below the toolbar will show the the flight time estimated
